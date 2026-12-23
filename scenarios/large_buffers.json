@@ -1,0 +1,11 @@
+{
+  "horizon": 480,
+  "interarrival": 8,
+  "batch_mass": 12,
+  "seed": 1729,
+  "stages": [
+    {"name": "Нагрев", "duration": 6, "buffer_capacity": 0},
+    {"name": "Прокатка", "duration": 10, "buffer_capacity": 6},
+    {"name": "Охлаждение", "duration": 7, "buffer_capacity": 4}
+  ]
+}

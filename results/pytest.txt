@@ -1,0 +1,18 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.5, pytest-9.2.0, pluggy-1.7.0
+rootdir: .
+plugins: anyio-4.16.0, huggingface_hub-2.8.0
+collected 156 items
+
+tests\test_cli.py ..........                                             [  6%]
+tests\test_editor.py .............                                       [ 14%]
+tests\test_examples.py .....                                             [ 17%]
+tests\test_gui.py ..                                                     [ 19%]
+tests\test_patterns.py ............                                      [ 26%]
+tests\test_playback.py .........                                         [ 32%]
+tests\test_simulation.py ............................................... [ 62%]
+..................                                                       [ 74%]
+tests\test_studio.py ........                                            [ 79%]
+tests\test_timetable_oracle.py ................................          [100%]
+
+============================= 156 passed in 7.01s =============================

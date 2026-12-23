@@ -1,0 +1,983 @@
+{
+  "project_version": "1.3.0",
+  "python_version": "3.14.5",
+  "cases": {
+    "base": {
+      "input": {
+        "horizon": 480,
+        "interarrival": 8,
+        "batch_mass": 12,
+        "seed": 1729,
+        "stages": [
+          {
+            "name": "Нагрев",
+            "duration": 6,
+            "buffer_capacity": 0
+          },
+          {
+            "name": "Прокатка",
+            "duration": 10,
+            "buffer_capacity": 3
+          },
+          {
+            "name": "Охлаждение",
+            "duration": 7,
+            "buffer_capacity": 2
+          }
+        ]
+      },
+      "result": {
+        "horizon": 480.0,
+        "arrived": 61,
+        "completed": 46,
+        "wip": 15,
+        "output_mass": 552.0,
+        "throughput_mass_per_hour": 69.0,
+        "mean_lead_time": 68.0,
+        "completed_at": [
+          23.0,
+          33.0,
+          43.0,
+          53.0,
+          63.0,
+          73.0,
+          83.0,
+          93.0,
+          103.0,
+          113.0,
+          123.0,
+          133.0,
+          143.0,
+          153.0,
+          163.0,
+          173.0,
+          183.0,
+          193.0,
+          203.0,
+          213.0,
+          223.0,
+          233.0,
+          243.0,
+          253.0,
+          263.0,
+          273.0,
+          283.0,
+          293.0,
+          303.0,
+          313.0,
+          323.0,
+          333.0,
+          343.0,
+          353.0,
+          363.0,
+          373.0,
+          383.0,
+          393.0,
+          403.0,
+          413.0,
+          423.0,
+          433.0,
+          443.0,
+          453.0,
+          463.0,
+          473.0
+        ],
+        "source_peak": 9,
+        "source_average": 3.0791666666666666,
+        "stages": [
+          {
+            "name": "Нагрев",
+            "started": 52,
+            "finished": 51,
+            "transferred": 51,
+            "peak_queue": 0,
+            "mean_queue": 0.0,
+            "idle_time": 32.0,
+            "busy_time": 310.0,
+            "blocked_time": 138.0,
+            "down_time": 0.0,
+            "utilization": 0.6458333333333334
+          },
+          {
+            "name": "Прокатка",
+            "started": 48,
+            "finished": 47,
+            "transferred": 47,
+            "peak_queue": 3,
+            "mean_queue": 2.5875,
+            "idle_time": 6.0,
+            "busy_time": 474.0,
+            "blocked_time": 0.0,
+            "down_time": 0.0,
+            "utilization": 0.9875
+          },
+          {
+            "name": "Охлаждение",
+            "started": 47,
+            "finished": 46,
+            "transferred": 46,
+            "peak_queue": 0,
+            "mean_queue": 0.0,
+            "idle_time": 154.0,
+            "busy_time": 326.0,
+            "blocked_time": 0.0,
+            "down_time": 0.0,
+            "utilization": 0.6791666666666667
+          }
+        ],
+        "source_waiting": 9,
+        "in_line": 6,
+        "events_processed": 205
+      }
+    },
+    "faster_rolling": {
+      "input": {
+        "horizon": 480,
+        "interarrival": 8,
+        "batch_mass": 12,
+        "seed": 1729,
+        "stages": [
+          {
+            "name": "Нагрев",
+            "duration": 6,
+            "buffer_capacity": 0
+          },
+          {
+            "name": "Прокатка",
+            "duration": 8,
+            "buffer_capacity": 3
+          },
+          {
+            "name": "Охлаждение",
+            "duration": 7,
+            "buffer_capacity": 2
+          }
+        ]
+      },
+      "result": {
+        "horizon": 480.0,
+        "arrived": 61,
+        "completed": 58,
+        "wip": 3,
+        "output_mass": 696.0,
+        "throughput_mass_per_hour": 87.0,
+        "mean_lead_time": 21.0,
+        "completed_at": [
+          21.0,
+          29.0,
+          37.0,
+          45.0,
+          53.0,
+          61.0,
+          69.0,
+          77.0,
+          85.0,
+          93.0,
+          101.0,
+          109.0,
+          117.0,
+          125.0,
+          133.0,
+          141.0,
+          149.0,
+          157.0,
+          165.0,
+          173.0,
+          181.0,
+          189.0,
+          197.0,
+          205.0,
+          213.0,
+          221.0,
+          229.0,
+          237.0,
+          245.0,
+          253.0,
+          261.0,
+          269.0,
+          277.0,
+          285.0,
+          293.0,
+          301.0,
+          309.0,
+          317.0,
+          325.0,
+          333.0,
+          341.0,
+          349.0,
+          357.0,
+          365.0,
+          373.0,
+          381.0,
+          389.0,
+          397.0,
+          405.0,
+          413.0,
+          421.0,
+          429.0,
+          437.0,
+          445.0,
+          453.0,
+          461.0,
+          469.0,
+          477.0
+        ],
+        "source_peak": 0,
+        "source_average": 0.0,
+        "stages": [
+          {
+            "name": "Нагрев",
+            "started": 61,
+            "finished": 60,
+            "transferred": 60,
+            "peak_queue": 0,
+            "mean_queue": 0.0,
+            "idle_time": 120.0,
+            "busy_time": 360.0,
+            "blocked_time": 0.0,
+            "down_time": 0.0,
+            "utilization": 0.75
+          },
+          {
+            "name": "Прокатка",
+            "started": 60,
+            "finished": 59,
+            "transferred": 59,
+            "peak_queue": 0,
+            "mean_queue": 0.0,
+            "idle_time": 6.0,
+            "busy_time": 474.0,
+            "blocked_time": 0.0,
+            "down_time": 0.0,
+            "utilization": 0.9875
+          },
+          {
+            "name": "Охлаждение",
+            "started": 59,
+            "finished": 58,
+            "transferred": 58,
+            "peak_queue": 0,
+            "mean_queue": 0.0,
+            "idle_time": 72.0,
+            "busy_time": 408.0,
+            "blocked_time": 0.0,
+            "down_time": 0.0,
+            "utilization": 0.85
+          }
+        ],
+        "source_waiting": 0,
+        "in_line": 3,
+        "events_processed": 238
+      }
+    },
+    "small_buffers": {
+      "input": {
+        "horizon": 480,
+        "interarrival": 8,
+        "batch_mass": 12,
+        "seed": 1729,
+        "stages": [
+          {
+            "name": "Нагрев",
+            "duration": 6,
+            "buffer_capacity": 0
+          },
+          {
+            "name": "Прокатка",
+            "duration": 10,
+            "buffer_capacity": 0
+          },
+          {
+            "name": "Охлаждение",
+            "duration": 7,
+            "buffer_capacity": 0
+          }
+        ]
+      },
+      "result": {
+        "horizon": 480.0,
+        "arrived": 61,
+        "completed": 46,
+        "wip": 15,
+        "output_mass": 552.0,
+        "throughput_mass_per_hour": 69.0,
+        "mean_lead_time": 68.0,
+        "completed_at": [
+          23.0,
+          33.0,
+          43.0,
+          53.0,
+          63.0,
+          73.0,
+          83.0,
+          93.0,
+          103.0,
+          113.0,
+          123.0,
+          133.0,
+          143.0,
+          153.0,
+          163.0,
+          173.0,
+          183.0,
+          193.0,
+          203.0,
+          213.0,
+          223.0,
+          233.0,
+          243.0,
+          253.0,
+          263.0,
+          273.0,
+          283.0,
+          293.0,
+          303.0,
+          313.0,
+          323.0,
+          333.0,
+          343.0,
+          353.0,
+          363.0,
+          373.0,
+          383.0,
+          393.0,
+          403.0,
+          413.0,
+          423.0,
+          433.0,
+          443.0,
+          453.0,
+          463.0,
+          473.0
+        ],
+        "source_peak": 12,
+        "source_average": 5.604166666666667,
+        "stages": [
+          {
+            "name": "Нагрев",
+            "started": 49,
+            "finished": 48,
+            "transferred": 48,
+            "peak_queue": 0,
+            "mean_queue": 0.0,
+            "idle_time": 2.0,
+            "busy_time": 292.0,
+            "blocked_time": 186.0,
+            "down_time": 0.0,
+            "utilization": 0.6083333333333333
+          },
+          {
+            "name": "Прокатка",
+            "started": 48,
+            "finished": 47,
+            "transferred": 47,
+            "peak_queue": 0,
+            "mean_queue": 0.0,
+            "idle_time": 6.0,
+            "busy_time": 474.0,
+            "blocked_time": 0.0,
+            "down_time": 0.0,
+            "utilization": 0.9875
+          },
+          {
+            "name": "Охлаждение",
+            "started": 47,
+            "finished": 46,
+            "transferred": 46,
+            "peak_queue": 0,
+            "mean_queue": 0.0,
+            "idle_time": 154.0,
+            "busy_time": 326.0,
+            "blocked_time": 0.0,
+            "down_time": 0.0,
+            "utilization": 0.6791666666666667
+          }
+        ],
+        "source_waiting": 12,
+        "in_line": 3,
+        "events_processed": 202
+      }
+    },
+    "large_buffers": {
+      "input": {
+        "horizon": 480,
+        "interarrival": 8,
+        "batch_mass": 12,
+        "seed": 1729,
+        "stages": [
+          {
+            "name": "Нагрев",
+            "duration": 6,
+            "buffer_capacity": 0
+          },
+          {
+            "name": "Прокатка",
+            "duration": 10,
+            "buffer_capacity": 6
+          },
+          {
+            "name": "Охлаждение",
+            "duration": 7,
+            "buffer_capacity": 4
+          }
+        ]
+      },
+      "result": {
+        "horizon": 480.0,
+        "arrived": 61,
+        "completed": 46,
+        "wip": 15,
+        "output_mass": 552.0,
+        "throughput_mass_per_hour": 69.0,
+        "mean_lead_time": 68.0,
+        "completed_at": [
+          23.0,
+          33.0,
+          43.0,
+          53.0,
+          63.0,
+          73.0,
+          83.0,
+          93.0,
+          103.0,
+          113.0,
+          123.0,
+          133.0,
+          143.0,
+          153.0,
+          163.0,
+          173.0,
+          183.0,
+          193.0,
+          203.0,
+          213.0,
+          223.0,
+          233.0,
+          243.0,
+          253.0,
+          263.0,
+          273.0,
+          283.0,
+          293.0,
+          303.0,
+          313.0,
+          323.0,
+          333.0,
+          343.0,
+          353.0,
+          363.0,
+          373.0,
+          383.0,
+          393.0,
+          403.0,
+          413.0,
+          423.0,
+          433.0,
+          443.0,
+          453.0,
+          463.0,
+          473.0
+        ],
+        "source_peak": 6,
+        "source_average": 1.3041666666666667,
+        "stages": [
+          {
+            "name": "Нагрев",
+            "started": 55,
+            "finished": 54,
+            "transferred": 54,
+            "peak_queue": 0,
+            "mean_queue": 0.0,
+            "idle_time": 62.0,
+            "busy_time": 328.0,
+            "blocked_time": 90.0,
+            "down_time": 0.0,
+            "utilization": 0.6833333333333333
+          },
+          {
+            "name": "Прокатка",
+            "started": 48,
+            "finished": 47,
+            "transferred": 47,
+            "peak_queue": 6,
+            "mean_queue": 4.425,
+            "idle_time": 6.0,
+            "busy_time": 474.0,
+            "blocked_time": 0.0,
+            "down_time": 0.0,
+            "utilization": 0.9875
+          },
+          {
+            "name": "Охлаждение",
+            "started": 47,
+            "finished": 46,
+            "transferred": 46,
+            "peak_queue": 0,
+            "mean_queue": 0.0,
+            "idle_time": 154.0,
+            "busy_time": 326.0,
+            "blocked_time": 0.0,
+            "down_time": 0.0,
+            "utilization": 0.6791666666666667
+          }
+        ],
+        "source_waiting": 6,
+        "in_line": 9,
+        "events_processed": 208
+      }
+    },
+    "outage": {
+      "input": {
+        "horizon": 480,
+        "interarrival": 8,
+        "batch_mass": 12,
+        "seed": 1729,
+        "stages": [
+          {
+            "name": "Нагрев",
+            "duration": 6,
+            "buffer_capacity": 0
+          },
+          {
+            "name": "Прокатка",
+            "duration": 10,
+            "buffer_capacity": 3,
+            "outages": [
+              {
+                "start": 120,
+                "end": 155
+              },
+              {
+                "start": 300,
+                "end": 320
+              }
+            ]
+          },
+          {
+            "name": "Охлаждение",
+            "duration": 7,
+            "buffer_capacity": 2
+          }
+        ]
+      },
+      "result": {
+        "horizon": 480.0,
+        "arrived": 61,
+        "completed": 41,
+        "wip": 20,
+        "output_mass": 492.0,
+        "throughput_mass_per_hour": 61.5,
+        "mean_lead_time": 96.41463414634147,
+        "completed_at": [
+          23.0,
+          33.0,
+          43.0,
+          53.0,
+          63.0,
+          73.0,
+          83.0,
+          93.0,
+          103.0,
+          113.0,
+          123.0,
+          168.0,
+          178.0,
+          188.0,
+          198.0,
+          208.0,
+          218.0,
+          228.0,
+          238.0,
+          248.0,
+          258.0,
+          268.0,
+          278.0,
+          288.0,
+          298.0,
+          328.0,
+          338.0,
+          348.0,
+          358.0,
+          368.0,
+          378.0,
+          388.0,
+          398.0,
+          408.0,
+          418.0,
+          428.0,
+          438.0,
+          448.0,
+          458.0,
+          468.0,
+          478.0
+        ],
+        "source_peak": 15,
+        "source_average": 6.291666666666667,
+        "stages": [
+          {
+            "name": "Нагрев",
+            "started": 46,
+            "finished": 46,
+            "transferred": 45,
+            "peak_queue": 0,
+            "mean_queue": 0.0,
+            "idle_time": 30.0,
+            "busy_time": 276.0,
+            "blocked_time": 174.0,
+            "down_time": 0.0,
+            "utilization": 0.575
+          },
+          {
+            "name": "Прокатка",
+            "started": 42,
+            "finished": 41,
+            "transferred": 41,
+            "peak_queue": 3,
+            "mean_queue": 2.5875,
+            "idle_time": 6.0,
+            "busy_time": 419.0,
+            "blocked_time": 0.0,
+            "down_time": 55.0,
+            "utilization": 0.8729166666666667
+          },
+          {
+            "name": "Охлаждение",
+            "started": 41,
+            "finished": 41,
+            "transferred": 41,
+            "peak_queue": 0,
+            "mean_queue": 0.0,
+            "idle_time": 193.0,
+            "busy_time": 287.0,
+            "blocked_time": 0.0,
+            "down_time": 0.0,
+            "utilization": 0.5979166666666667
+          }
+        ],
+        "source_waiting": 15,
+        "in_line": 5,
+        "events_processed": 195
+      }
+    },
+    "stochastic": {
+      "input": {
+        "horizon": 480,
+        "interarrival": 8,
+        "batch_mass": 12,
+        "seed": 1729,
+        "stages": [
+          {
+            "name": "Нагрев",
+            "duration": 6,
+            "buffer_capacity": 0,
+            "duration_jitter": 1
+          },
+          {
+            "name": "Прокатка",
+            "duration": 10,
+            "buffer_capacity": 3,
+            "duration_jitter": 2
+          },
+          {
+            "name": "Охлаждение",
+            "duration": 7,
+            "buffer_capacity": 2,
+            "duration_jitter": 1
+          }
+        ]
+      },
+      "result": {
+        "horizon": 480.0,
+        "arrived": 61,
+        "completed": 46,
+        "wip": 15,
+        "output_mass": 552.0,
+        "throughput_mass_per_hour": 69.0,
+        "mean_lead_time": 69.63257823913044,
+        "completed_at": [
+          25.381907,
+          36.628933,
+          47.14477,
+          54.361004,
+          64.30831,
+          72.937301,
+          83.645195,
+          91.480965,
+          99.987478,
+          109.736164,
+          120.16403,
+          131.626422,
+          142.137146,
+          154.989148,
+          166.322642,
+          176.999836,
+          188.841459,
+          197.256536,
+          206.705254,
+          217.200315,
+          225.721939,
+          233.861564,
+          244.02037,
+          254.054327,
+          265.067017,
+          275.897597,
+          283.893268,
+          295.863815,
+          304.1416,
+          313.948594,
+          321.802616,
+          332.703725,
+          344.070228,
+          355.549397,
+          365.993059,
+          374.221151,
+          387.396071,
+          394.12089,
+          404.248195,
+          416.221914,
+          426.065578,
+          435.513833,
+          446.901493,
+          455.893656,
+          463.952864,
+          474.119023
+        ],
+        "source_peak": 9,
+        "source_average": 3.241727747916667,
+        "stages": [
+          {
+            "name": "Нагрев",
+            "started": 52,
+            "finished": 51,
+            "transferred": 51,
+            "peak_queue": 0,
+            "mean_queue": 0.0,
+            "idle_time": 28.774476,
+            "busy_time": 313.524791,
+            "blocked_time": 137.700733,
+            "down_time": 0.0,
+            "utilization": 0.6531766479166666
+          },
+          {
+            "name": "Прокатка",
+            "started": 48,
+            "finished": 47,
+            "transferred": 47,
+            "peak_queue": 3,
+            "mean_queue": 2.59048528125,
+            "idle_time": 6.685687,
+            "busy_time": 473.314313,
+            "blocked_time": 0.0,
+            "down_time": 0.0,
+            "utilization": 0.9860714854166667
+          },
+          {
+            "name": "Охлаждение",
+            "started": 47,
+            "finished": 46,
+            "transferred": 46,
+            "peak_queue": 0,
+            "mean_queue": 0.0,
+            "idle_time": 160.903492,
+            "busy_time": 319.096508,
+            "blocked_time": 0.0,
+            "down_time": 0.0,
+            "utilization": 0.6647843916666667
+          }
+        ],
+        "source_waiting": 9,
+        "in_line": 6,
+        "events_processed": 205
+      }
+    }
+  },
+  "stochastic_summary": {
+    "replications": 30,
+    "mean_completed": 46.3,
+    "sample_sd_completed": 0.8366600265340756,
+    "min_completed": 45,
+    "max_completed": 48
+  },
+  "replications": [
+    {
+      "seed": 1729,
+      "completed": 46,
+      "mean_lead_time": 69.63257823913044,
+      "throughput_mass_per_hour": 69.0
+    },
+    {
+      "seed": 1730,
+      "completed": 45,
+      "mean_lead_time": 69.48031302222222,
+      "throughput_mass_per_hour": 67.5
+    },
+    {
+      "seed": 1731,
+      "completed": 46,
+      "mean_lead_time": 66.53094706521739,
+      "throughput_mass_per_hour": 69.0
+    },
+    {
+      "seed": 1732,
+      "completed": 47,
+      "mean_lead_time": 61.54620836170213,
+      "throughput_mass_per_hour": 70.5
+    },
+    {
+      "seed": 1733,
+      "completed": 45,
+      "mean_lead_time": 70.78132773333333,
+      "throughput_mass_per_hour": 67.5
+    },
+    {
+      "seed": 1734,
+      "completed": 47,
+      "mean_lead_time": 64.01547085106384,
+      "throughput_mass_per_hour": 70.5
+    },
+    {
+      "seed": 1735,
+      "completed": 46,
+      "mean_lead_time": 63.53805543478261,
+      "throughput_mass_per_hour": 69.0
+    },
+    {
+      "seed": 1736,
+      "completed": 47,
+      "mean_lead_time": 66.02501431914894,
+      "throughput_mass_per_hour": 70.5
+    },
+    {
+      "seed": 1737,
+      "completed": 47,
+      "mean_lead_time": 64.38341625531915,
+      "throughput_mass_per_hour": 70.5
+    },
+    {
+      "seed": 1738,
+      "completed": 46,
+      "mean_lead_time": 64.56910306521739,
+      "throughput_mass_per_hour": 69.0
+    },
+    {
+      "seed": 1739,
+      "completed": 46,
+      "mean_lead_time": 64.8725282826087,
+      "throughput_mass_per_hour": 69.0
+    },
+    {
+      "seed": 1740,
+      "completed": 47,
+      "mean_lead_time": 62.67607317021277,
+      "throughput_mass_per_hour": 70.5
+    },
+    {
+      "seed": 1741,
+      "completed": 48,
+      "mean_lead_time": 60.933386041666665,
+      "throughput_mass_per_hour": 72.0
+    },
+    {
+      "seed": 1742,
+      "completed": 46,
+      "mean_lead_time": 69.99532102173913,
+      "throughput_mass_per_hour": 69.0
+    },
+    {
+      "seed": 1743,
+      "completed": 46,
+      "mean_lead_time": 67.6130509347826,
+      "throughput_mass_per_hour": 69.0
+    },
+    {
+      "seed": 1744,
+      "completed": 45,
+      "mean_lead_time": 72.92333102222223,
+      "throughput_mass_per_hour": 67.5
+    },
+    {
+      "seed": 1745,
+      "completed": 46,
+      "mean_lead_time": 65.82837326086955,
+      "throughput_mass_per_hour": 69.0
+    },
+    {
+      "seed": 1746,
+      "completed": 46,
+      "mean_lead_time": 67.06995854347826,
+      "throughput_mass_per_hour": 69.0
+    },
+    {
+      "seed": 1747,
+      "completed": 47,
+      "mean_lead_time": 67.62622438297872,
+      "throughput_mass_per_hour": 70.5
+    },
+    {
+      "seed": 1748,
+      "completed": 47,
+      "mean_lead_time": 65.37865576595745,
+      "throughput_mass_per_hour": 70.5
+    },
+    {
+      "seed": 1749,
+      "completed": 46,
+      "mean_lead_time": 68.31777891304348,
+      "throughput_mass_per_hour": 69.0
+    },
+    {
+      "seed": 1750,
+      "completed": 46,
+      "mean_lead_time": 70.7055687173913,
+      "throughput_mass_per_hour": 69.0
+    },
+    {
+      "seed": 1751,
+      "completed": 47,
+      "mean_lead_time": 63.75922557446809,
+      "throughput_mass_per_hour": 70.5
+    },
+    {
+      "seed": 1752,
+      "completed": 45,
+      "mean_lead_time": 76.49692366666667,
+      "throughput_mass_per_hour": 67.5
+    },
+    {
+      "seed": 1753,
+      "completed": 47,
+      "mean_lead_time": 62.361523936170215,
+      "throughput_mass_per_hour": 70.5
+    },
+    {
+      "seed": 1754,
+      "completed": 46,
+      "mean_lead_time": 63.36851826086957,
+      "throughput_mass_per_hour": 69.0
+    },
+    {
+      "seed": 1755,
+      "completed": 48,
+      "mean_lead_time": 57.935867854166666,
+      "throughput_mass_per_hour": 72.0
+    },
+    {
+      "seed": 1756,
+      "completed": 47,
+      "mean_lead_time": 64.55353568085107,
+      "throughput_mass_per_hour": 70.5
+    },
+    {
+      "seed": 1757,
+      "completed": 45,
+      "mean_lead_time": 76.42485675555555,
+      "throughput_mass_per_hour": 67.5
+    },
+    {
+      "seed": 1758,
+      "completed": 46,
+      "mean_lead_time": 70.99553517391304,
+      "throughput_mass_per_hour": 69.0
+    }
+  ]
+}
